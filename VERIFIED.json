@@ -1,0 +1,210 @@
+{
+  "note": "SHA-256 of each documentation page, as served, on the day the rules in SKILL.md were checked against it.",
+  "pages": {
+    "account-streaming.md": {
+      "sha256": "2730adfb19805ebdb9f2628a3a37ba1fbdd03ead1e40887b1796497c3c50c201",
+      "url": "https://docs.myfundedperpetuals.com/account-streaming.md"
+    },
+    "api-capabilities.md": {
+      "sha256": "326efee5f2932844ff4cf408be9b724cefbbfb8b69125c82890f132f37b3dedc",
+      "url": "https://docs.myfundedperpetuals.com/api-capabilities.md"
+    },
+    "api-reference.md": {
+      "sha256": "5c9da4d9537d78e2f7c2dc7f262d6d643f9e8f570ed327d2b402b931e03636e7",
+      "url": "https://docs.myfundedperpetuals.com/api-reference.md"
+    },
+    "api-reference__accounts__cancel-all-working-orders.md": {
+      "sha256": "8a57268aa7e45d3131d5febf28f92ebd01cd04505984b0a616ea081aeb70f1bb",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/accounts/cancel-all-working-orders.md"
+    },
+    "api-reference__accounts__close-all-open-positions.md": {
+      "sha256": "a5db35b9e7a4058311e68785825d49c3b0ce8705f74ba5c3b829b2ac7cef0d22",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/accounts/close-all-open-positions.md"
+    },
+    "api-reference__accounts__get-a-challenge-account.md": {
+      "sha256": "48a067b88a8829a3255dcb9be73c84b2a4a84756d07d8a43551c8c1c53d41a61",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/accounts/get-a-challenge-account.md"
+    },
+    "api-reference__accounts__get-effective-account-trading-policy.md": {
+      "sha256": "0318548b294b44bf42eb3444f58666f7e325e380f32db34850f90571a296725d",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/accounts/get-effective-account-trading-policy.md"
+    },
+    "api-reference__accounts__list-challenge-accounts.md": {
+      "sha256": "40b965b091736220f76f20c6213944cb679472eca667c1a5cc9057835ec487ed",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/accounts/list-challenge-accounts.md"
+    },
+    "api-reference__authentication__get-the-api-keys-access.md": {
+      "sha256": "d1935f3522aad399358531fb1f469c03ebd0ab28eff93a4cb8de66d4b708c6ab",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/authentication/get-the-api-keys-access.md"
+    },
+    "api-reference__fills__list-fills-in-settlement-order.md": {
+      "sha256": "be7a250439abd1e7a89eeaeec137f7fb48fafe04d11a8eb1741669c75ca26cc9",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/fills/list-fills-in-settlement-order.md"
+    },
+    "api-reference__general__get-api-information.md": {
+      "sha256": "c3e03616375c9db595ef4288588f891a4859dc91f91ad3667da89434449a833e",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/general/get-api-information.md"
+    },
+    "api-reference__markets__get-a-tradable-market.md": {
+      "sha256": "2ac10be81000775d4aafef12f049eb1fd430ea5c9527bb32cc8d3d46265738b5",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/markets/get-a-tradable-market.md"
+    },
+    "api-reference__markets__get-an-execution-quote.md": {
+      "sha256": "94ae29048c8b1b59f8127a0bdd4ada7fb0a6763f21ce84842ac181b5019d1f0c",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/markets/get-an-execution-quote.md"
+    },
+    "api-reference__markets__list-tradable-markets.md": {
+      "sha256": "676e08f99c18d0e60c4ce841c7967e1a5fd13b39999a88dbcd6591a298ec3b03",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/markets/list-tradable-markets.md"
+    },
+    "api-reference__orders__cancel-a-working-order.md": {
+      "sha256": "30fc8d1dcdb34c6db623efe9d663fae21a2490383196ecf373d494907a00eaaf",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/orders/cancel-a-working-order.md"
+    },
+    "api-reference__orders__get-an-order.md": {
+      "sha256": "e7caa8af625bbb28ebc3b03ea1a5a2996860e25ac40a0b7601ac8ffde18e3ccb",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/orders/get-an-order.md"
+    },
+    "api-reference__orders__list-recent-orders.md": {
+      "sha256": "59a8973a7697f07a5d03aaa7563ca2217cb2382a6ad9f37ca7ad739827997ab6",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/orders/list-recent-orders.md"
+    },
+    "api-reference__orders__modify-a-working-order.md": {
+      "sha256": "72570f3eb106dab46457ecc46b28107d2c33be5b3f8d9dbab07f84a861d60cd2",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/orders/modify-a-working-order.md"
+    },
+    "api-reference__orders__place-a-standard-or-advanced-order.md": {
+      "sha256": "a3184b6ea04a7ce33a8c9dee82d0005768e9fee8eb33c660bf8cb8a31710902f",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/orders/place-a-standard-or-advanced-order.md"
+    },
+    "api-reference__orders__update-tpsl-attached-to-a-resting-limit-stop-or-take-entry.md": {
+      "sha256": "23410eb76f9eb596ea3a05e9c2026d712a8f97e84548b1772861dd43e12c2d6d",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/orders/update-tpsl-attached-to-a-resting-limit-stop-or-take-entry.md"
+    },
+    "api-reference__positions__atomically-update-position-tpsl-orders.md": {
+      "sha256": "f1777bd305bff204d22e87e979ae05b5b6c13fc1b8fa55064c99d4a271031bd2",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/positions/atomically-update-position-tpsl-orders.md"
+    },
+    "api-reference__positions__close-part-or-all-of-a-position.md": {
+      "sha256": "7a043e5702fe1303e27fcf496023213e144f101d9865665431ec5c3df3ea5e85",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/positions/close-part-or-all-of-a-position.md"
+    },
+    "api-reference__positions__get-a-position.md": {
+      "sha256": "519fd369951d121a7811c653bb447ced660367d3cc8de5bf218a5ede188f67f6",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/positions/get-a-position.md"
+    },
+    "api-reference__positions__list-open-positions.md": {
+      "sha256": "28d578dea2bbc4b7d19e76f363089b4884f139b43c23b91270a5cadfd10acb44",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/positions/list-open-positions.md"
+    },
+    "api-reference__positions__reverse-a-position.md": {
+      "sha256": "4f450892573a366fd1fe0df2a88a118c1c40e70e24ba658ef96e2335ee4dcce2",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/positions/reverse-a-position.md"
+    },
+    "api-reference__positions__set-the-positions-extra-isolated-margin.md": {
+      "sha256": "013018ade4d6c56eec2d1f34a33c5ac9629eee988fa8462d2141a4cc413f9d64",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/positions/set-the-positions-extra-isolated-margin.md"
+    },
+    "api-reference__price-alerts__create-a-price-alert.md": {
+      "sha256": "0da1e69b95d0520a0057513efb9d33d19245756a12645a7fac22864c3e23bf98",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/price-alerts/create-a-price-alert.md"
+    },
+    "api-reference__strategy-orders__create-a-scaled-price-ladder.md": {
+      "sha256": "99054e40e67e129e4f58c610d856be197ed3112a089981a4a545993714eaa087",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/strategy-orders/create-a-scaled-price-ladder.md"
+    },
+    "api-reference__strategy-orders__create-a-twap-or-vwap-order.md": {
+      "sha256": "acd247f8b1f02f39c60ae5c1e0b2e21168255f83692628e63acff3868787bec0",
+      "url": "https://docs.myfundedperpetuals.com/api-reference/strategy-orders/create-a-twap-or-vwap-order.md"
+    },
+    "api-troubleshooting.md": {
+      "sha256": "3d974cc680f00710e6b3ae6b7fe3c01c78b70f6d8b7ac68042daf01b9855baea",
+      "url": "https://docs.myfundedperpetuals.com/api-troubleshooting.md"
+    },
+    "asyncapi.yaml": {
+      "sha256": "8773d037a2e6f59ae6503ad0d1e87fd2d81afaab8bfbce9282cf324bfea8a01a",
+      "url": "https://docs.myfundedperpetuals.com/asyncapi.yaml"
+    },
+    "authentication.md": {
+      "sha256": "d389bfb867248184011be8fb16eaa77b8d39978a8bef7097b60367e48837b25f",
+      "url": "https://docs.myfundedperpetuals.com/authentication.md"
+    },
+    "automation-faq.md": {
+      "sha256": "c2df8eb54da633ead201b8de5cf50d271dd2a771a5f27a7495fc7b6a534bf794",
+      "url": "https://docs.myfundedperpetuals.com/automation-faq.md"
+    },
+    "building-a-bot.md": {
+      "sha256": "c60a340bd9d38230bab9fa42cdcc99c09dd2eaca4fcfcc94402a4e08f5cf991d",
+      "url": "https://docs.myfundedperpetuals.com/building-a-bot.md"
+    },
+    "errors-and-rate-limits.md": {
+      "sha256": "23dc9ebd9f9131d6003eb1b17e716016ec077438dba4320d3e32685780688a96",
+      "url": "https://docs.myfundedperpetuals.com/errors-and-rate-limits.md"
+    },
+    "guides__asset-exposure-limits.md": {
+      "sha256": "f1bd9e1d544a1adc13875d11edbf34ca041413311cec6a02d5f4fd7a9743e99f",
+      "url": "https://docs.myfundedperpetuals.com/guides/asset-exposure-limits.md"
+    },
+    "guides__challenges-and-rules.md": {
+      "sha256": "66b34eb9b72001c159056cd757394ff2890561eddb872c865f413ce786453b62",
+      "url": "https://docs.myfundedperpetuals.com/guides/challenges-and-rules.md"
+    },
+    "guides__commissions-and-fees.md": {
+      "sha256": "c8c677b37c733cbaa5cf6a62b2870c4518e075acf152424d7b0d158b7823b497",
+      "url": "https://docs.myfundedperpetuals.com/guides/commissions-and-fees.md"
+    },
+    "guides__tradable-assets.md": {
+      "sha256": "392a866d4e9e1194a8b91815f5731db0572b6d30073bba913b44167c14f19e0e",
+      "url": "https://docs.myfundedperpetuals.com/guides/tradable-assets.md"
+    },
+    "guides__trading-guide.md": {
+      "sha256": "1cd5dbff62ec66f2cf2e47144e07f8c7cd941b183c4b6f40414767014b867be9",
+      "url": "https://docs.myfundedperpetuals.com/guides/trading-guide.md"
+    },
+    "idempotency.md": {
+      "sha256": "70fce045e181a1699b1fa0032c071ef13a03a3352d58ed679f4ab58ea4ace84d",
+      "url": "https://docs.myfundedperpetuals.com/idempotency.md"
+    },
+    "market-streaming.md": {
+      "sha256": "b1c3bda0be9fa7c5e9349ff5e573558a1536a1c52031ca3ca03e293aba05ca42",
+      "url": "https://docs.myfundedperpetuals.com/market-streaming.md"
+    },
+    "mcp-server.md": {
+      "sha256": "7b3039a6d653f74d3d1cbc19eb5fc89e045de355908cee213da563c67e44fac6",
+      "url": "https://docs.myfundedperpetuals.com/mcp-server.md"
+    },
+    "openapi.yaml": {
+      "sha256": "a4510cfe8ddde76a408adf4ac376c8d2e01a745f6334c30bc3edbd04ea16ae1e",
+      "url": "https://docs.myfundedperpetuals.com/openapi.yaml"
+    },
+    "pagination.md": {
+      "sha256": "108f88ce2d89799b7d26c9896096b7c2f32c110cebdcf60a97ed4f3c29980102",
+      "url": "https://docs.myfundedperpetuals.com/pagination.md"
+    },
+    "quickstart.md": {
+      "sha256": "55146bb3b77c68cd49567bf1db4f39c17e11e32cd71ab92b7f460e64dfd4bc53",
+      "url": "https://docs.myfundedperpetuals.com/quickstart.md"
+    },
+    "sandbox.md": {
+      "sha256": "a13954a380e73557d131048e14cee694f8e1a553b30195ee2b35dddd3a51949a",
+      "url": "https://docs.myfundedperpetuals.com/sandbox.md"
+    },
+    "settings__api-keys.md": {
+      "sha256": "8f55ede766135da12d89367b6cda4559626543aafb538b03e098029212183dcd",
+      "url": "https://docs.myfundedperpetuals.com/settings/api-keys.md"
+    },
+    "settings__trading.md": {
+      "sha256": "bc64952392963c5a02d1a0148bf27c0504f40a0ad672ed62a48cbb5ff6412a54",
+      "url": "https://docs.myfundedperpetuals.com/settings/trading.md"
+    },
+    "trading-policy.md": {
+      "sha256": "d0eab0537fdca5f8f934e0e72d07ea679dfcae43091f44483d208cbbb8ef3109",
+      "url": "https://docs.myfundedperpetuals.com/trading-policy.md"
+    },
+    "trading-with-api.md": {
+      "sha256": "95780356af9a7cba781e007ae5efcd0d6d7856a2c285b10f67f8722eb2be120f",
+      "url": "https://docs.myfundedperpetuals.com/trading-with-api.md"
+    }
+  },
+  "verified_date": "2026-12-30"
+}

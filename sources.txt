@@ -1,0 +1,66 @@
+# Official MyFundedPerps pages pulled into ref/ by refresh_docs.py. One URL per line.
+# Index of everything MyFundedPerps publishes: https://docs.myfundedperpetuals.com/llms.txt
+# Only public documentation pages belong here. Never an API host.
+# A page added here has no hash in VERIFIED.json, so the script lists it in
+# ref/_CHANGED.txt as "NEW" until you verify it and run the script with --accept.
+
+# --- Contract (machine-readable: exact request / response schemas)
+https://docs.myfundedperpetuals.com/openapi.yaml
+https://docs.myfundedperpetuals.com/asyncapi.yaml
+
+# --- Developer guides
+https://docs.myfundedperpetuals.com/quickstart.md
+https://docs.myfundedperpetuals.com/api-capabilities.md
+https://docs.myfundedperpetuals.com/authentication.md
+https://docs.myfundedperpetuals.com/sandbox.md
+https://docs.myfundedperpetuals.com/idempotency.md
+https://docs.myfundedperpetuals.com/pagination.md
+https://docs.myfundedperpetuals.com/errors-and-rate-limits.md
+https://docs.myfundedperpetuals.com/trading-with-api.md
+https://docs.myfundedperpetuals.com/trading-policy.md
+https://docs.myfundedperpetuals.com/market-streaming.md
+https://docs.myfundedperpetuals.com/account-streaming.md
+https://docs.myfundedperpetuals.com/mcp-server.md
+https://docs.myfundedperpetuals.com/api-reference.md
+https://docs.myfundedperpetuals.com/building-a-bot.md
+https://docs.myfundedperpetuals.com/api-troubleshooting.md
+https://docs.myfundedperpetuals.com/automation-faq.md
+
+# --- Endpoint reference: key access, accounts, markets, positions, orders, fills
+https://docs.myfundedperpetuals.com/api-reference/authentication/get-the-api-keys-access.md
+https://docs.myfundedperpetuals.com/api-reference/general/get-api-information.md
+https://docs.myfundedperpetuals.com/api-reference/accounts/list-challenge-accounts.md
+https://docs.myfundedperpetuals.com/api-reference/accounts/get-a-challenge-account.md
+https://docs.myfundedperpetuals.com/api-reference/accounts/get-effective-account-trading-policy.md
+https://docs.myfundedperpetuals.com/api-reference/accounts/cancel-all-working-orders.md
+https://docs.myfundedperpetuals.com/api-reference/accounts/close-all-open-positions.md
+https://docs.myfundedperpetuals.com/api-reference/markets/list-tradable-markets.md
+https://docs.myfundedperpetuals.com/api-reference/markets/get-a-tradable-market.md
+https://docs.myfundedperpetuals.com/api-reference/markets/get-an-execution-quote.md
+https://docs.myfundedperpetuals.com/api-reference/positions/list-open-positions.md
+https://docs.myfundedperpetuals.com/api-reference/positions/get-a-position.md
+https://docs.myfundedperpetuals.com/api-reference/positions/close-part-or-all-of-a-position.md
+https://docs.myfundedperpetuals.com/api-reference/positions/atomically-update-position-tpsl-orders.md
+https://docs.myfundedperpetuals.com/api-reference/positions/reverse-a-position.md
+https://docs.myfundedperpetuals.com/api-reference/positions/set-the-positions-extra-isolated-margin.md
+https://docs.myfundedperpetuals.com/api-reference/orders/list-recent-orders.md
+https://docs.myfundedperpetuals.com/api-reference/orders/place-a-standard-or-advanced-order.md
+https://docs.myfundedperpetuals.com/api-reference/orders/get-an-order.md
+https://docs.myfundedperpetuals.com/api-reference/orders/cancel-a-working-order.md
+https://docs.myfundedperpetuals.com/api-reference/orders/modify-a-working-order.md
+https://docs.myfundedperpetuals.com/api-reference/orders/update-tpsl-attached-to-a-resting-limit-stop-or-take-entry.md
+https://docs.myfundedperpetuals.com/api-reference/fills/list-fills-in-settlement-order.md
+
+# --- Strategy orders and price alerts
+https://docs.myfundedperpetuals.com/api-reference/strategy-orders/create-a-twap-or-vwap-order.md
+https://docs.myfundedperpetuals.com/api-reference/strategy-orders/create-a-scaled-price-ladder.md
+https://docs.myfundedperpetuals.com/api-reference/price-alerts/create-a-price-alert.md
+
+# --- Product rules that change what an order can do
+https://docs.myfundedperpetuals.com/guides/trading-guide.md
+https://docs.myfundedperpetuals.com/guides/asset-exposure-limits.md
+https://docs.myfundedperpetuals.com/guides/commissions-and-fees.md
+https://docs.myfundedperpetuals.com/guides/challenges-and-rules.md
+https://docs.myfundedperpetuals.com/guides/tradable-assets.md
+https://docs.myfundedperpetuals.com/settings/api-keys.md
+https://docs.myfundedperpetuals.com/settings/trading.md
